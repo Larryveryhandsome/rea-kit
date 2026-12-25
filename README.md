@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="房仲自動化神器：新案一進來，先知道該給誰" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-1f5a4a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>LINE automation kit for Taiwanese agents: buyer matching, setup wizard and daily patrols.</sub></p>
+<!-- 門面結束 -->
+
 # 房仲自動化神器（rea-kit）
 
 給台灣房仲、土地開發仲介、不動產業務的 **LINE 自動化小幫手**：在 LINE 上記買方需求、新增物件馬上配對、每天自動找「想買房的人」的貼文與各平台新物件。
@@ -9,6 +17,14 @@
 > 授權：[Apache-2.0](LICENSE)。可以免費使用、自架、修改、商用；轉散布時請保留 LICENSE 與 [NOTICE](NOTICE)（含作者與客製化聯絡資訊）。
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 功能一覽（哪些已經能用）
 
