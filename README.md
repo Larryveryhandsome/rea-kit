@@ -1,7 +1,7 @@
 <!-- 門面開始 -->
 <p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="房仲自動化神器：新案一進來，先知道該給誰" width="100%"></a></p>
 
-<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-1f5a4a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-1f5a4a?style=for-the-badge"></a> <a href="https://line.me/R/ti/p/%40141bvcds"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
 
 <p align="center"><sub>LINE automation kit for Taiwanese agents: buyer matching, setup wizard and daily patrols.</sub></p>
 <!-- 門面結束 -->
@@ -100,7 +100,7 @@
 自己架需要一台 24 小時開機的電腦、穩定網路和 HTTPS 網址。不想顧這些，可以跟我們租：
 主機、網址、LINE 串接代辦、每日備份、自動更新都包含；**資料歸你所有，退租時完整匯出**。
 
-方案與草稿價格見 **[docs/主機租用方案.md](docs/主機租用方案.md)**，或直接 LINE 問我們：[林其衞](https://line.me/ti/p/xzHT2IywOM)（請註明「房仲自動化神器 租主機」）。
+方案與草稿價格見 **[docs/主機租用方案.md](docs/主機租用方案.md)**，或直接 LINE 問我們：[官方帳號 @141bvcds（林其衞）](https://line.me/R/ti/p/%40141bvcds)（請註明「房仲自動化神器 租主機」）。
 
 ## 開發者
 
@@ -145,8 +145,8 @@ python tools/pii_scan.py --all                           # 去識別化掃描（
 
 歡迎加 LINE 跟我們聊。我們會依需求的範圍與複雜度報價，原則上以實際報價單為準。
 
-<a href="https://line.me/ti/p/xzHT2IywOM"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/zh-Hant.png" alt="加入好友" height="36"></a>
+<a href="https://line.me/R/ti/p/%40141bvcds"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/zh-Hant.png" alt="加入好友" height="36"></a>
 
-- 💬 LINE：[林其衞](https://line.me/ti/p/xzHT2IywOM)（請註明「房仲自動化神器 客製化」）
+- 💬 [LINE 官方帳號 @141bvcds（林其衞）](https://line.me/R/ti/p/%40141bvcds)（請註明「房仲自動化神器 客製化」）
 - 🏢 留白事務所：網頁設計、AI 自動化、房仲遠端助理
 - 👤 作者：[留白事務所](https://github.com/Larryveryhandsome)
